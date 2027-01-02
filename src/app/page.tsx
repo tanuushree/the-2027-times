@@ -1,7 +1,9 @@
+import { Hero } from "@/components/hero/hero";
+
 export default function Home() {
   return (
-    <main className="flex flex-1 items-center justify-center p-8">
-      <h1 className="text-4xl">Bookfelt</h1>
+    <main className="flex-1">
+      <Hero />
     </main>
   );
 }
